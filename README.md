@@ -1,0 +1,2 @@
+# Afk
+AFKya dair hersey
